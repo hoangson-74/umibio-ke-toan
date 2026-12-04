@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Umibio · Quản trị nội bộ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="./logo-umibio.png" alt="Umibio" class="brand-logo">
+        <div class="brand-sub">Quản trị nội bộ</div>
+      </div>
+      <nav id="nav"></nav>
+      <div class="role-box">
+        <div class="role-label">Đang xem với vai</div>
+        <div class="role-switch" id="roleSwitch">
+          <button data-role="nhanvien">Nhân viên</button>
+          <button data-role="admin">Admin</button>
+        </div>
+        <a href="#" class="reset-link" id="resetData">Làm lại dữ liệu mẫu</a>
+      </div>
+    </aside>
+    <main class="main" id="main"></main>
+  </div>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="drawer"></aside>
+  <div class="toast" id="toast"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
